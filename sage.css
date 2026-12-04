@@ -1,0 +1,159 @@
+
+:root {
+  --sage-bg: #101b18;
+  --sage-panel: #1c2a24;
+  --sage-panel-light: #29392f;
+
+  --sage-amber: #d6b477;
+  --sage-amber-light: #f0dca7;
+  --sage-amber-dark: #8e7145;
+
+  --sage-text: #e8e3d5;
+  --sage-muted: #a7aa96;
+
+  --sage-border: rgba(214, 180, 119, 0.35);
+}
+
+/* พื้นหลังหน้าโปรไฟล์ */
+.sage-profile {
+  position: relative;
+  width: min(100%, 1100px);
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+
+  color: var(--sage-text);
+  background:
+    radial-gradient(
+      circle at 85% 10%,
+      rgba(214, 180, 119, 0.08),
+      transparent 30%
+    ),
+    var(--sage-bg);
+
+  border: 1px solid var(--sage-border);
+  border-radius: 18px;
+
+  font-family: "Noto Serif Thai", serif;
+  line-height: 1.8;
+}
+
+/* หัวข้อหลัก */
+.sage-profile h1 {
+  color: var(--sage-amber-light);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+  margin-bottom: 8px;
+}
+
+/* หัวข้อย่อย */
+.sage-profile h2 {
+  color: var(--sage-amber);
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--sage-border);
+}
+
+/* ข้อความทั่วไป */
+.sage-profile p {
+  color: var(--sage-text);
+  font-size: 0.95rem;
+}
+
+.sage-profile .subtitle {
+  color: var(--sage-muted);
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+}
+
+/* กล่องข้อมูล */
+.sage-profile .info-card {
+  padding: 24px;
+  margin: 18px 0;
+
+  background: linear-gradient(
+    135deg,
+    var(--sage-panel),
+    rgba(28, 42, 36, 0.75)
+  );
+
+  border: 1px solid var(--sage-border);
+  border-radius: 12px;
+
+  box-shadow:
+    inset 0 0 20px rgba(0, 0, 0, 0.15),
+    0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* ป้ายข้อมูล */
+.sage-profile .tag {
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 4px;
+
+  color: var(--sage-amber-light);
+  background: rgba(214, 180, 119, 0.08);
+
+  border: 1px solid var(--sage-border);
+  border-radius: 4px;
+
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+}
+
+/* ภาพตัวละคร */
+.sage-profile .character-image {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+
+  border: 1px solid var(--sage-border);
+  border-radius: 12px;
+
+  filter: saturate(0.85);
+  transition: filter 0.4s ease;
+}
+
+.sage-profile .character-image:hover {
+  filter: saturate(1);
+}
+
+/* ลิงก์ */
+.sage-profile a {
+  color: var(--sage-amber);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.sage-profile a:hover {
+  color: var(--sage-amber-light);
+}
+
+/* เส้นคั่น */
+.sage-profile hr {
+  border: none;
+  border-top: 1px solid var(--sage-border);
+  margin: 28px 0;
+}
+
+/* แสดงผลบนมือถือ */
+@media (max-width: 600px) {
+  .sage-profile {
+    padding: 18px;
+    border-radius: 10px;
+  }
+
+  .sage-profile .info-card {
+    padding: 16px;
+  }
+
+  .sage-profile h1 {
+    letter-spacing: 0.04em;
+  }
+}
